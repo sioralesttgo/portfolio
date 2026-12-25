@@ -2,7 +2,7 @@
 
 Personal portfolio of Pranav Patil, third-year BE engineering student.
 
-**Live:** https://YOUR-LINK.vercel.app
+**Live:** https://pranavpatil-portfolio.vercel.app/
 
 ## Features
 - Typing effect
