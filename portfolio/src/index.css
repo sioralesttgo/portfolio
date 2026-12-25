@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+html { scroll-behavior: smooth; }
+
+body {
+  background: #05060f;
+  color: #e5e7eb;
+  font-family: system-ui, sans-serif;
+  cursor: none;
+}
+
+a, button { cursor: none; }
+
+@media (hover: none) {
+  body, a, button { cursor: auto; }
+}
